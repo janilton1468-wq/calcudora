@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt=br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="app">
+    <header>
+        <div>
+            <h1>CALCULADORA <span>PRO</span></h1>
+            <p>Calculadora inteligente</p>
+        </div>
+        <button id="themeBtn" title="Alternar tema">☀</button>
+    </header>
+
+    <main class="calculator">
+        <div class="screen">
+            <div id="expression" class="expression"></div>
+            <div id="display" class="display">0</div>
+        </div>
+
+        <div class="scientific" id="scientific">
+            <button data-action="sqrt">√</button>
+            <button data-action="square">x²</button>
+            <button data-action="power">xʸ</button>
+            <button data-value="(">(</button>
+            <button data-value=")">)</button>
+            <button data-action="pi">π</button>
+            <button data-action="sin">sin</button>
+            <button data-action="cos">cos</button>
+            <button data-action="tan">tan</button>
+            <button data-action="log">log</button>
+        </div>
+
+        <div class="buttons">
+            <button class="function" data-action="clear">AC</button>
+            <button class="function" data-action="delete">DEL</button>
+            <button class="function" data-value="%">%</button>
+            <button class="operator" data-value="/">÷</button>
+
+            <button data-value="7">7</button>
+            <button data-value="8">8</button>
+            <button data-value="9">9</button>
+            <button class="operator" data-value="*">×</button>
+
+            <button data-value="4">4</button>
+            <button data-value="5">5</button>
+            <button data-value="6">6</button>
+            <button class="operator" data-value="-">−</button>
+
+            <button data-value="1">1</button>
+            <button data-value="2">2</button>
+            <button data-value="3">3</button>
+            <button class="operator" data-value="+">+</button>
+
+            <button data-action="sign">±</button>
+            <button data-value="0">0</button>
+            <button data-value=".">.</button>
+            <button class="equal" data-action="calculate">=</button>
+        </div>
+    </main>
+
+    <section class="history">
+        <div class="history-header">
+            <h2>Histórico</h2>
+            <button id="clearHistory">Limpar</button>
+        </div>
+        <div id="historyList">
+            <p class="empty">Nenhum cálculo realizado.</p>
+        </div>
+    </section>
+
+    <footer>© 2026 Calculadora Pro | Desenvolvido com HTML, CSS e JavaScript</footer>
+</div>
+
+    <script src="java/java.js"></script>
+</body>
+</html>
